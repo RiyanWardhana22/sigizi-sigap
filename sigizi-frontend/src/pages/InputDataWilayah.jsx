@@ -48,7 +48,7 @@ const DAFTAR_WILAYAH_SUMUT = [
   "Kota Gunungsitoli",
 ];
 
-const API_URL = "http://localhost/sigizi-sigap/sigizi-backend";
+const API_URL = import.meta.env.VITE_API_BASE_URL;
 
 export default function InputDataWilayah() {
   const navigate = useNavigate();
